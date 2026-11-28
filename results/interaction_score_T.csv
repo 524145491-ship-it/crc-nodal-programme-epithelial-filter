@@ -1,0 +1,3 @@
+model,df,AIC,LRT_P
+score + T (additive),11,395.199969451193,
+score x T (interaction),14,399.596134091776,0.658520490677305

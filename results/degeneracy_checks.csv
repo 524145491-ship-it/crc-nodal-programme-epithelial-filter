@@ -1,0 +1,5 @@
+check,n_features,min_adjP,n_FDR005,n_NA_P,note,n_models,OR_min,OR_max,n_NA,n_rows,P_min,P_max,null_median,null_q025,null_q975
+differential expression,21755,0.279956226699591,0,0,no all-significant / all-null pattern,,,,,,,,,,
+independence models,,,,,"OR range plausible, no constant values",9,1.20893652080597,9.83803263900448,0,,,,,,
+external replication,,,,,Wilcoxon-only rows intentionally have no OR,,,,2,4,0.00268649325168989,0.0208297078962052,,,
+permutation null,,,,,main-model null; median near 1,,,,,,,,1.03252694858325,0.775822448704316,1.33214302925102

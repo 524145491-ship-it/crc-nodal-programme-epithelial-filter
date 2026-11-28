@@ -1,0 +1,15 @@
+cohort,variable,n_total,n_missing
+TCGA,t_stage,501,1
+TCGA,age,501,2
+TCGA,gender,501,0
+TCGA,tissue_or_organ_of_origin,501,0
+TCGA,stromal,501,0
+TCGA,immune,501,0
+TCGA,os_time,501,1
+TCGA,os_event,501,0
+GSE41258,t_stage,125,0
+GSE41258,msi_bin,125,11
+GSE41258,stromal,125,0
+GSE41258,immune,125,0
+GSE41258,recur_event,125,4
+GSE41258,rec_time,125,103

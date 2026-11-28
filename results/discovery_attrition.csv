@@ -1,0 +1,5 @@
+step,n,events
+analysed (post-QC),365,97
+RFS event recorded,362,97
+RFS time > 0,361,96
+prognosis complete cases (M1 covariates),330,90
