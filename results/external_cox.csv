@@ -1,5 +1,0 @@
-"set","outcome","n","events","HR","lower","upper","P","note"
-"TCGA","OS (univariate)",475,72,1.08384264124249,0.86528517175206,1.35760430124661,0.483487243574688,NA
-"TCGA","OS (adjusted)",475,72,1.01504154046145,0.792605127683573,1.29990242666418,0.90583237158206,NA
-"GSE41258","Recurrence (univariate)",21,21,NA,NA,NA,NA,"not estimable: no censored observations"
-"validation","RFS (univariate)",100,21,1.250399106251,0.760715433242377,2.05529933611212,0.378136581175134,NA

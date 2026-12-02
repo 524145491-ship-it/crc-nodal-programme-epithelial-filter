@@ -1,6 +1,0 @@
-item,value
-cohorts post-QC,GSE39582 discovery 365; GSE39582 validation 107; TCGA COAD+READ 501; GSE41258 125; GSE14333 226; GSE17536 136
-permutation main model,"OR 3.97, P=0.001"
-random gene sets main model,"OR 3.97, P=0.006"
-extraction x N chi-square,3.5969e-06
-extraction-adjusted limma,"n_sig=22, top100 overlap=75"
