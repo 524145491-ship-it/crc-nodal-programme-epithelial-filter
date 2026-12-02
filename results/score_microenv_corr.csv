@@ -1,0 +1,5 @@
+variable,pearson_r
+ESTIMATE stromal,0.759241872842968
+ESTIMATE immune,0.524556859838198
+CIT C4 (indicator),0.456096408667219
+T stage (ordinal),0.0934040710147454

@@ -1,0 +1,2 @@
+cohort,endpoint,n,events,logrank_P,stage_stratified_logrank_P
+TCGA COAD+READ,PanCanAtlas PFS (positive follow-up),460,91,0.0391092929035061,0.112852602501952

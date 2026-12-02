@@ -1,0 +1,26 @@
+# 结论台账
+
+| 结论 | 方向 | 数值 | 出处 |
+|---|---|---|---|
+| 全协变量校正后，N+ 与 N0 的差异无基因达到 FDR<0.05 | 阴性 | 0 个基因；最小 adj.P = 0.280 | `results/program_summary.csv` |
+| 全协变量校正后 FDR<0.10 且 \|log2FC\|≥0.5 仍为 0 个，程序评分按内部预定义第 3 级预案派生 | 阴性（降级） | top 100 基因（53 上调、47 下调） | `results/program_summary.csv` |
+| 在 discovery（派生集，含选择偏倚）中，程序评分与 N+ 正相关，且校正越多 OR 越大 | 正（派生集内估计） | 未校正 OR 3.08（2.32–4.10）；+T+MMR+CIT OR 4.19（2.86–6.13）；全模型 OR 8.84（4.57–17.10） | `results/independence.csv` |
+| 内部验证集（质控后 107 例、+T+MMR 完整例 96 例）中评分与 N+ 无显著关联 | 阴性/不一致 | 未校正 OR 1.21（0.81–1.81，P = 0.346，n = 107）；+T+MMR OR 1.17（0.76–1.81，P = 0.481，n = 96） | `results/independence.csv` |
+| TCGA 中评分与 N+ 正相关 | 正 | OR 1.88（1.24–2.84），P = 0.0027（n = 409、151 事件） | `results/external.csv` |
+| GSE41258 中评分与 N+ 正相关 | 正 | OR 3.55（1.38–9.15），P = 0.0087（n = 114、46 事件） | `results/external.csv` |
+| 评分与 ESTIMATE 间质分高度相关 | 正（混杂） | 发现完整集 r = 0.759（发现质控后 0.745；验证质控后 0.790；合并原始 0.752） | `results/score_microenv_corr.csv`、`results/score_microenv_corr_cohorts.csv` |
+| 评分对 RFS 无超越基线的预后增量 | 阴性 | HR 1.15（P = 0.528）；嵌套 LRT P = 0.526；C-index 0.6350→0.6356；AIC 985.7→987.3 | `results/prognosis.csv`、`results/prognosis_models.csv`、`results/prognosis_lrt.csv` |
+| 评分与 TCGA 总生存无关联 | 阴性 | 单变量 HR 1.08（P = 0.486，n = 475、72 事件）；校正后 HR 1.01（P = 0.911，n = 473、71 事件） | `results/external_cox.csv` |
+| 评分随 N 负荷（N0→N1→N2）单调升高 | 正 | GSE39582 JT P < 1e-9（N0 207/N1 89/N2 60）；TCGA P = 0.0053（327/107/67） | `results/robust_n_gradient.csv` |
+| 评分在 CIT C1/C2/C3/C5 内仍区分 N0/N+；C6 仅 pMMR 剔除单水平 MMR 并用 Firth 惩罚回归 | 正（亚型内） | BH 校正后 C1 OR 3.77、C2 4.19、C3 8.01、C5 4.60（均 P≤0.00032）；C4 OR 3.02（BH P=0.135）；C6 仅 pMMR Firth OR 2.17（BH P=0.135，Wilcoxon BH P=0.084） | `results/within_cit.csv` |
+| T3 层内评分与 N+ 相关 | 正 | 未校正 OR 3.10（2.20–4.37，P = 1.13e-10）；+MMR+CIT OR 4.17（2.64–6.59） | `results/t3_stratum.csv` |
+| 主结论模型（+T+MMR+CIT）下，置换与随机基因集均显示评分优于随机 | 正（仅关联层面） | 置换 P = 0.001（1000 次下限，obs OR 4.19）；随机基因集 P = 0.006（500 次） | `results/robust_permutation_main.csv`、`results/robust_random_main.csv` |
+| 将 RNA 提取方法纳入校正后，仍存在残余 N 相关差异 | 正（敏感性） | 22 个基因达 FDR<0.05 且 \|log2FC\|≥0.5；与冻结 top100 重叠 75 个 | `results/extraction_sensitivity.csv` |
+| 评分与 T 分期无交互，T3 内高 OR 非 T 交互所致 | 阴性（交互检验） | score×T 交互 LRT P = 0.668 | `results/interaction_score_T.csv` |
+| GSE39582 原生 CIT 与统一重算 CMS（CMScaller）高度一致 | 正（分型锚定） | Cramér's V = 0.7392（P = 1.42e-134）；C4 中 97.5% 为 CMS4（39/40），C2 中 72.9% 为 CMS1（70/96），C3 中 77.4% 为 CMS3（48/62） | `results/cit_cms_concordance.csv` |
+| TCGA 纳入统一 CMS 与官方 MSI 后，原 100 基因 bulk 评分与 N+ 的关联失去显著性；加入共线 ESTIMATE 间质引起压制偏倚膨胀 | 阴性（核心修正） | TCGA 未校正 OR 1.25（P = 0.020）；+Clinical+MSI+CMS OR 1.20（0.91–1.59，P = 0.199）；+CMS+CRIS OR 1.17（0.87–1.57，P = 0.295）；再加共线间质后膨胀至 OR 1.99（P = 0.0014）；TCGA 各 CMS 亚型内均阴性（CMS1 1.11、CMS2 0.97、CMS3 2.26、CMS4 0.96，BH P ≥ 0.217） | `results/independence_cms_cris.csv`、`results/within_cms_cohorts.csv` |
+| TCGA PanCanAtlas 官方 PFS/DSS/DFS/OS 及 GSE39582 CMS 校正 RFS/OS 均显示原 bulk 评分无独立预后增量 | 阴性（多终点） | TCGA PFS 全模型（n = 433、89 事件）HR 1.08（0.74–1.56，LRT P = 0.702，C-index 0.6613→0.6614，zph P = 0.738）；临床基线 PFS LRT P = 0.439；DSS LRT P = 0.351；DFS LRT P = 0.406；OS LRT P = 0.194；GSE39582 CMS 模型 RFS LRT P = 0.499、OS LRT P = 0.187 | `results/tcga_pfs_dss_cox.csv` |
+| 原 bulk 评分高度追踪 CAF、内皮与巨噬细胞浸润并强烈负相关于肿瘤细胞占比，在 TCGA 中无显著方差块增量 | 混杂/阴性 | EPIC CAFs r = 0.653 / 0.688 / 0.728；EPIC otherCells r = −0.652 / −0.773 / −0.742；TCGA 方差块基线 McFadden R² = 0.1460，加入评分 0.1510（LRT P = 0.0807）；TCGA EPIC 全校正 OR 1.44（0.95–2.16，P = 0.083） | `results/score_tme_cell_corr.csv`、`results/variance_blocks.csv`、`results/epic_adjusted_models.csv` |
+| 间质相关 Hallmark 通路（EMT/肌发生/血管生成/凝血）在微环境校正后衰减至阴性或反转，而肿瘤内在代谢与增殖通路下调跨队列稳健保留 | 正（机制分化） | GSE39582 EMT NES 由 +3.61（padj = 1.20e-43）降至全模型 +1.20（padj = 0.297）/ EPIC +1.30（padj = 0.158）；TCGA EMT 由 +1.81 反转至 EPIC −1.57；OXPHOS 在 GSE39582 全模型（−1.92，padj = 1.40e-5）与 TCGA EPIC（−2.91，padj = 3.24e-22）均持续负富集 | `results/gsea_hallmark_attenuation.csv`、`results/gsea_tcga_attenuation.csv`、`results/gsea_all_cohorts_attenuation.csv` |
+| 双独立肿瘤及配对癌旁单细胞图谱（TISCH2 整理汇总表：GSE166555 66,050 细胞［36,822 肿瘤、29,228 癌旁正常］/12 例；E-MTAB-8107 34,284 细胞［23,175 肿瘤、11,109 癌旁正常］/7 例；合计 40,337 个正常细胞）一致证实原 N+ 上调基因高度富集于间质血管与髓系而非恶性上皮 | 正（单细胞溯源） | GSE166555 间质血管 18/53（34.0%，OR 5.37，BH P = 1.51e-6）、髓系 10/53（18.9%，OR 3.94，BH P = 0.0016）、恶性上皮 0/53；E-MTAB-8107 间质血管 22/53（41.5%，OR 5.63，BH P = 8.84e-8）、髓系 6/53（11.3%，OR 3.94，BH P = 0.0158）、恶性上皮 2/53（3.8%） | `results/sc_lineage_enrichment.csv`、`results/sc_atlas_summary.csv` |
+| 单细胞原位上皮过滤（2,450 恶性标记基因宇宙）将跨队列间质共线性减半，在独立 TCGA 中挽救 CMS/CRIS/EPIC 独立且在次要亚型分层中富集于上皮型 CMS2 与代谢型 CMS3 内部的 N+ 关联，而去共线性生存检验全面证实淋巴结状态与无进展生存解耦 | 正（核心突破） | sc-Strict Malignant 100（83 下调/17 上调，各质控后队列臂独立计算并标准化）使 TCGA 间质相关 r 由 0.833 降至 0.391；TCGA N+ 关联（统一纳入解剖部位 SITE 协变量）：+Clin+MSI+CMS OR 1.60（1.26–2.03，P = 0.00013）、+Clin+MSI+CMS+CRIS OR 1.64（1.27–2.12，P = 0.00013）、+Clin+MSI+CMS+CRIS+EPIC 全细胞比例 OR 1.84（1.39–2.44，P = 2.35e-5）；TCGA 亚型内次要验证（BH 校正）：CMS2（n = 137）OR 2.04（1.20–3.45，BH P = 0.0159）、CMS3（n = 79）OR 2.88（1.40–5.95，BH P = 0.0159）、CMS4（n = 147）OR 1.17（0.82–1.68，BH P = 0.397）、CMS1（n = 81）OR 1.41（0.70–2.85，BH P = 0.397）；去共线性 CMS 校正 TCGA PFS 均阴性：sc-Strict Malignant HR 0.96（0.76–1.20，P = 0.701），sc-Stromal/Vascular HR 1.01（0.75–1.37，P = 0.947；仅在并入共线 ESTIMATE 间质 r = 0.909 时出现压制伪阳性 HR 2.21，P = 0.012） | `results/sc_subscores_replication.csv`、`results/sc_strict_malignant_deep_tcga.csv`、`results/sc_epithelial_filtered_discovery.csv` |

@@ -1,0 +1,3 @@
+universe,n_genes_tested,full_n_FDR005,full_n_FDR010_FC05,full_min_adjP,tmmr_n_FDR005,top100_up,top100_down
+Non-TME epithelial universe (sc-filtered),16369,0,0,0.208695407362292,181,25,75
+Strict Malignant-marker universe,2450,0,0,0.0513043058957866,25,17,83

@@ -1,0 +1,7 @@
+cohort,platform,n,n0,n_pos,msi_nonmissing_n,dmmr_msi_pct,cms1_pct,cms2_pct,cms3_pct,cms4_pct,events_primary,events_os_gdc,events_os_pancan,time_nonmissing_n,median_observed_months
+GSE39582 discovery,GPL570,365,207,158,337,17.2,16.4,30.4,15.3,23.8,97,,,365,48
+GSE39582 validation,GPL570,107,70,37,96,14.6,15,26.2,15,36.4,21,,,102,63
+TCGA COAD+READ,RNA-seq,501,327,174,371,15.9,16.4,27.3,16,29.5,95,79,76,478,20
+GSE41258,GPL96,125,77,48,114,24.6,16,24.8,11.2,31.2,22,,,125,85
+GSE14333,GPL570,226,137,89,0,,18.6,23.9,17.7,28.3,48,,,223,39.2
+GSE17536,GPL570,136,79,57,0,,19.9,31.6,14,27.2,32,,,136,37.1

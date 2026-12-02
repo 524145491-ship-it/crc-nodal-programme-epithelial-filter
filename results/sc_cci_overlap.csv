@@ -1,0 +1,17 @@
+matched_gene,atlas,interaction_name,pathway_name,ligand,receptor,agonist,antagonist,co_A_receptor,co_I_receptor,evidence,annotation,interaction_name_2,matched_role,direction,consensus_origin
+CD72,CRC_GSE166555,SEMA4D_CD72,SEMA4,SEMA4D,CD72,"","","","",PMID: 22325954,Cell-Cell Contact,SEMA4D - CD72,receptor,up_in_Npos,Lymphoid
+CD72,CRC_EMTAB8107,SEMA4D_CD72,SEMA4,SEMA4D,CD72,"","","","",PMID: 22325954,Cell-Cell Contact,SEMA4D - CD72,receptor,up_in_Npos,Lymphoid
+CTF1,CRC_GSE166555,CTF1_LIFR_IL6ST,LIFR,CTF1,LIFR_IL6ST,"","","","",KEGG: hsa04060,Secreted Signaling,CTF1 - (LIFR+IL6ST),ligand,up_in_Npos,Non_specific
+CTF1,CRC_EMTAB8107,CTF1_LIFR_IL6ST,LIFR,CTF1,LIFR_IL6ST,"","","","",KEGG: hsa04060,Secreted Signaling,CTF1 - (LIFR+IL6ST),ligand,up_in_Npos,Non_specific
+LILRB3,CRC_GSE166555,ANGPTL2_PIRB,ANGPTL,ANGPTL2,LILRB3,"","","","",PMID: 24478758,Secreted Signaling,ANGPTL2 - PIRB,receptor,up_in_Npos,Myeloid
+LILRB3,CRC_GSE166555,ANGPTL1_PIRB,ANGPTL,ANGPTL1,LILRB3,"","","","",PMID: 24478758,Secreted Signaling,ANGPTL1 - PIRB,receptor,up_in_Npos,Myeloid
+LILRB3,CRC_GSE166555,ANGPTL7_PIRB,ANGPTL,ANGPTL7,LILRB3,"","","","",PMID: 24478758,Secreted Signaling,ANGPTL7 - PIRB,receptor,up_in_Npos,Myeloid
+LILRB3,CRC_EMTAB8107,ANGPTL2_PIRB,ANGPTL,ANGPTL2,LILRB3,"","","","",PMID: 24478758,Secreted Signaling,ANGPTL2 - PIRB,receptor,up_in_Npos,Myeloid
+LILRB3,CRC_EMTAB8107,ANGPTL1_PIRB,ANGPTL,ANGPTL1,LILRB3,"","","","",PMID: 24478758,Secreted Signaling,ANGPTL1 - PIRB,receptor,up_in_Npos,Myeloid
+LILRB3,CRC_EMTAB8107,ANGPTL7_PIRB,ANGPTL,ANGPTL7,LILRB3,"","","","",PMID: 24478758,Secreted Signaling,ANGPTL7 - PIRB,receptor,up_in_Npos,Myeloid
+PDGFRB,CRC_GSE166555,PDGFA_PDGFRB,PDGF,PDGFA,PDGFRB,"",PDGF antagonist,"","",PMID: 15207812,Secreted Signaling,PDGFA - PDGFRB,receptor,up_in_Npos,Stromal_Vascular
+PDGFRB,CRC_GSE166555,PDGFB_PDGFRB,PDGF,PDGFB,PDGFRB,"",PDGF antagonist,"","",PMID: 15207812,Secreted Signaling,PDGFB - PDGFRB,receptor,up_in_Npos,Stromal_Vascular
+PDGFRB,CRC_GSE166555,PDGFD_PDGFRB,PDGF,PDGFD,PDGFRB,"",PDGF antagonist,"","",PMID: 15207812,Secreted Signaling,PDGFD - PDGFRB,receptor,up_in_Npos,Stromal_Vascular
+PDGFRB,CRC_EMTAB8107,PDGFA_PDGFRB,PDGF,PDGFA,PDGFRB,"",PDGF antagonist,"","",PMID: 15207812,Secreted Signaling,PDGFA - PDGFRB,receptor,up_in_Npos,Stromal_Vascular
+PDGFRB,CRC_EMTAB8107,PDGFB_PDGFRB,PDGF,PDGFB,PDGFRB,"",PDGF antagonist,"","",PMID: 15207812,Secreted Signaling,PDGFB - PDGFRB,receptor,up_in_Npos,Stromal_Vascular
+PDGFRB,CRC_EMTAB8107,PDGFD_PDGFRB,PDGF,PDGFD,PDGFRB,"",PDGF antagonist,"","",PMID: 15207812,Secreted Signaling,PDGFD - PDGFRB,receptor,up_in_Npos,Stromal_Vascular

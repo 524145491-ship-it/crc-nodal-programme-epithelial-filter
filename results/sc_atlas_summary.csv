@@ -1,0 +1,3 @@
+atlas,n_cells,n_tumor_cells,n_normal_cells,pct_normal_cells,n_patients,n_paired_patients
+CRC_GSE166555,66050,36822,29228,44.3,12,11
+CRC_EMTAB8107,34284,23175,11109,32.4,7,7

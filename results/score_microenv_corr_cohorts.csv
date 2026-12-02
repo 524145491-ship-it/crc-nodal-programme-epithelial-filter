@@ -1,0 +1,5 @@
+scope,n,pearson_r_stromal
+GSE39582 discovery complete-case (n=336),336,0.759241872842968
+GSE39582 discovery post-QC (n=365),365,0.744962099150434
+GSE39582 validation post-QC (n=107),107,0.78964816191149
+GSE39582 pooled post-QC raw ssGSEA (n=472),472,0.752158623095512

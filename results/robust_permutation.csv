@@ -1,0 +1,2 @@
+model,n_perm,obs_OR,null_median,null_q025,null_q975,P_empirical
+full (+T+MMR+CIT+stromal+immune),1000,10.7968101466884,1.10971724442017,0.732421368857152,1.58566113720308,0.000999000999000999
